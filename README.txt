@@ -1,1 +1,1 @@
-This project is about advanced Git branching.
+This project is about advanced Git advanced branching.
