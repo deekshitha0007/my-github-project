@@ -1,2 +1,1 @@
-Welcome to my first Git repository.
-Learning Git commands and version control.
+This project is about advanced Git branching.
