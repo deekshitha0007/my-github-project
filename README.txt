@@ -7,3 +7,4 @@ This project demostartes Git branch and merging.
 =======
 This project is about advanced Git advanced branching.
 >>>>>>> feature-A
+Learning advanced Git operations
